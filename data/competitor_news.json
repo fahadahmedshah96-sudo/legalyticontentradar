@@ -1,5 +1,35 @@
 [
   {
+    "id": "dfa18254574b783a",
+    "competitor": "Manifest Law",
+    "url": "https://manifestlaw.com/press/diraimondo-schroeder-chooses-manifest",
+    "title": "Read Article",
+    "published_date": null,
+    "news_type": "Needs classification",
+    "summary": "New item found on a configured competitor press listing. Review the linked page before classifying.",
+    "why_it_matters": "AI or human analysis pending; do not treat this row as a validated competitive claim.",
+    "source_type": "Discovered listing link",
+    "source_date": "2026-12-07",
+    "location": "Configured public source",
+    "last_checked": "2026-12-07T20:37:13Z",
+    "change_status": "new_discovery"
+  },
+  {
+    "id": "a7be24955bff5e9d",
+    "competitor": "Tukki",
+    "url": "https://tukki.ai/press/all-articles/2",
+    "title": "See more notes",
+    "published_date": null,
+    "news_type": "Needs classification",
+    "summary": "New item found on a configured competitor press listing. Review the linked page before classifying.",
+    "why_it_matters": "AI or human analysis pending; do not treat this row as a validated competitive claim.",
+    "source_type": "Discovered listing link",
+    "source_date": "2026-12-07",
+    "location": "Configured public source",
+    "last_checked": "2026-12-07T20:37:13Z",
+    "change_status": "new_discovery"
+  },
+  {
     "id": "99513120a2018f29",
     "competitor": "Manifest Law",
     "url": "https://manifestlaw.com/press/matt-minor-joins-manifest-law",
