@@ -5,9 +5,8 @@
     "source_type": "Press listing",
     "include_path": "/press/",
     "status": "seeded; listing discovery needs runner validation",
-    "last_checked": "2026-12-15T03:20:09Z",
-    "http_status": null,
-    "last_error": "Fetch unavailable or blocked by robots.txt"
+    "last_checked": "2026-12-21T16:43:07Z",
+    "http_status": 200
   },
   {
     "competitor": "Tukki",
@@ -15,7 +14,7 @@
     "source_type": "Press listing",
     "include_path": "/press",
     "status": "seeded; listing discovery needs runner validation",
-    "last_checked": "2026-12-15T03:20:09Z",
+    "last_checked": "2026-12-21T16:43:07Z",
     "http_status": 200
   }
 ]
