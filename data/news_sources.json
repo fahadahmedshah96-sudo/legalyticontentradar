@@ -5,7 +5,7 @@
     "source_type": "Press listing",
     "include_path": "/press/",
     "status": "seeded; listing discovery needs runner validation",
-    "last_checked": "2026-12-21T16:43:07Z",
+    "last_checked": "2026-12-28T17:34:49Z",
     "http_status": 200
   },
   {
@@ -14,7 +14,7 @@
     "source_type": "Press listing",
     "include_path": "/press",
     "status": "seeded; listing discovery needs runner validation",
-    "last_checked": "2026-12-21T16:43:07Z",
+    "last_checked": "2026-12-28T17:34:49Z",
     "http_status": 200
   }
 ]
